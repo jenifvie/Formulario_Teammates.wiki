@@ -8,18 +8,18 @@ O TEAMMATES é uma ferramenta online gratuita para gerenciar avaliações de col
 
 **Após o preenchimento deste formulário, com o uso e prática do Github, poderemos responder as respectivas questões:**
 
-O projeto TEAMMATES é 'bom' para esta disciplina?
+- O projeto TEAMMATES é 'bom' para esta disciplina?
 
-Como mapear atividades do plano de aulas para atividades no github?
+- Como mapear atividades do plano de aulas para atividades no github?
 
-Quais os subconjuntos de atividades 'candidatos'?
+- Quais os subconjuntos de atividades 'candidatos'?
 
-Como acompanhar o que cada estudante faz individualmente e em equipe?
+- Como acompanhar o que cada estudante faz individualmente e em equipe?
 
-O que o professor gostaria de ver?
+- O que o professor gostaria de ver?
 
-O que o estudante gostaria de ver?
+- O que o estudante gostaria de ver?
 
-Como avaliar atividades realizadas por estudantes com base em seu registro no github?
+- Como avaliar atividades realizadas por estudantes com base em seu registro no github?
 
-E muitas outras mais ...
+      E muitas outras mais ...
